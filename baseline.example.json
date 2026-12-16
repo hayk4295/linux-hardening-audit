@@ -1,0 +1,11 @@
+{
+  "required_signals": [
+    "ssh_root_login_disabled",
+    "host_firewall_enabled",
+    "audit_logging_enabled",
+    "time_sync_enabled",
+    "automatic_security_updates_enabled"
+  ],
+  "max_snapshot_age_hours": 24,
+  "max_pending_critical_updates": 0
+}

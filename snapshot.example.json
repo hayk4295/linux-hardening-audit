@@ -1,0 +1,12 @@
+{
+  "host": "training-app-02",
+  "observed_at": "2026-12-15T09:00:00Z",
+  "signals": {
+    "ssh_root_login_disabled": true,
+    "host_firewall_enabled": false,
+    "audit_logging_enabled": null,
+    "time_sync_enabled": true,
+    "automatic_security_updates_enabled": true
+  },
+  "pending_critical_updates": 2
+}
